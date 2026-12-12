@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi-search"
+version = "0.1.0"
+description = "Low-memory search engine and theoretical investigation over the hexadecimal digits of pi"
+requires-python = ">=3.10"
+
+[project.scripts]
+pi-search = "pi_search.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
